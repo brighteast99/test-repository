@@ -1,0 +1,18 @@
+# brighteast99/common-ci의 move-tags 워크플로를 검증하기 위한 호출 워크플로입니다.
+name: Release
+
+on:
+  release:
+    types: [published]
+  # 이벤트 검증(AC-14)을 확인하기 위한 수동 실행입니다.
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  move-tags:
+    uses: brighteast99/common-ci/.github/workflows/move-tags.yml@a0a5442a3de0b20d8fd9b132e50b1f06692206de
+    with:
+      app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
+    secrets:
+      app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
