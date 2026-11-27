@@ -4,7 +4,7 @@ name: Release
 on:
   release:
     types: [published]
-  # 이벤트 검증(AC-14)을 확인하기 위한 수동 실행입니다.
+  # Release 발행이 아닌 수동 실행에서 move-tags가 경고만 남기고 태그를 바꾸지 않는지 확인하기 위해 둡니다.
   workflow_dispatch:
 
 permissions: {}
