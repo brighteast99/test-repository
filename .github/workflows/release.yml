@@ -11,7 +11,7 @@ permissions: {}
 
 jobs:
   move-tags:
-    uses: brighteast99/common-ci/.github/workflows/move-tags.yml@cc571ea148bcf5da6defe962349f22369dfd58f2
+    uses: brighteast99/common-ci/.github/workflows/move-tags.yml@3f3be5af3fa0320816be7b879ce9fc98824efec2
     with:
       app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
     secrets:
